@@ -7,6 +7,10 @@ what you want for .hero-img
 */
 
 
+main{
+    top: -120px;
+}
+
 .hero{
     box-sizing: border-box;
     top: 0;
