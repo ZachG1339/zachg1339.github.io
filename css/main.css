@@ -1,0 +1,114 @@
+@font-face {
+  font-family: 'iceland';
+  src: url('../iceland/Iceland-Regular.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap; /* Shows fallback text while the custom font loads */
+}
+
+:root {
+    --bckgnd: #FFFFFFFF;
+    --header-font-size: 2rem;
+}
+
+
+*{ 
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0; 
+}
+
+body{
+    background-color: var(--bckgnd);
+    text-align: justify;
+    text-align-last: center;
+}
+
+main{
+    box-sizing: border-box;
+    position: relative;
+    top: -120px;
+}
+
+
+h1{
+    font-family: iceland, sans-serif;
+    font-size: 4rem;
+}
+
+.relative{
+    position: relative;
+}
+
+.absolute{
+    position: absolute;
+}
+
+.header-bar{
+    background-color: #3A3A3A75;
+    color: white;
+    font-family: iceland, sans-serif;
+    font-size: 1.3rem;
+    padding-block: 1rem;
+    position: sticky;
+    top: 0;
+    backdrop-filter: blur(16px);
+    z-index: 50;
+    padding-block: 30px;
+}
+
+.header-container{
+    max-width: 80rem;
+    width: 100%;
+    height: 100%;
+    margin-inline: auto;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 5rem;
+}
+
+.header-nav{
+    /* margin-right: 10rem; */
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-evenly;
+    gap: 3rem;
+}
+
+.header-nav a{
+    text-decoration:none;
+    color: #ffffff;
+    font-size: var(--header-font-size);
+}
+
+
+.header-url{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 2rem;
+}
+
+.icon{
+    width: 3.5rem;
+    height: 3.5rem;
+    border-radius:0.8rem;
+    display: flex;
+    align-items:center;
+    justify-content: center;
+}
+
+.CV{
+    border: 2px solid #ffffff;
+    text-align: center;
+    vertical-align: middle;
+    padding: 0.45rem;
+    font-size: var(--header-font-size);
+    text-decoration: none;
+    color: #ffffff;
+    font-family: iceland;
+}
+
